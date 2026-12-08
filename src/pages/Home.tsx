@@ -5,6 +5,7 @@ import { ServicesPreview } from '../components/home/ServicesPreview';
 import { WhyChooseUs } from '../components/home/WhyChooseUs';
 import { ApprovalsPreview } from '../components/home/ApprovalsPreview';
 import { ContactCTA } from '../components/home/ContactCTA';
+import { FAQ } from '../components/home/FAQ';
 
 export const Home: React.FC = () => {
   return (
@@ -24,7 +25,10 @@ export const Home: React.FC = () => {
       {/* 5. Approvals & Credentials Preview */}
       <ApprovalsPreview />
 
-      {/* 6. Contact CTA Banner */}
+      {/* 6. Frequently Asked Questions (AEO) */}
+      <FAQ />
+
+      {/* 7. Contact CTA Banner */}
       <ContactCTA />
     </main>
   );

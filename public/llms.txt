@@ -1,0 +1,30 @@
+# ClearEarth Safety Consultancy LLC
+
+> Dubai-licensed Occupational Safety Consultancy (DET Commercial License No. 1639056) based in Al Satwa, Dubai, UAE. Provides third-party inspection & certification of on-shore and off-shore equipment, occupational safety and equipment operator training (60+ courses), and instrumentation inspection & testing across the United Arab Emirates.
+
+## Key facts
+
+- Legal name: CLEAREARTH SAFETY CONSULTANCY L.L.C (Arabic: واضح أرض شركة استشارات السلامة ذ.م.م)
+- Commercial License No.: 1639056, issued by the Department of Economy and Tourism (DET), Government of Dubai
+- Licensed activity: Occupational Safety Consultancy
+- Accreditation record: Inspection Entity Classification NOC from the Emirates International Accreditation Centre (EIAC)
+- Technical Manager: Rodel Lausin Acula, Mechanical Engineer
+- Location: Al Satwa, Dubai, United Arab Emirates
+- Service area: Dubai and across the UAE
+- Phone / WhatsApp: +971 52 484 8216
+- Phone: +971 54 1539 115
+- Email: clearearthsafety@gmail.com
+
+## Services
+
+- [Inspection & Certification](__SITE_URL__/services/inspection-certification): Third-party inspection and certification of lifting equipment (mobile, tower and overhead EOT cranes, forklifts, MEWPs/boom and scissor lifts, cradles, hoists), lifting accessories (webbing, wire rope and chain slings, shackles, eyebolts, spreader beams), pressure vessels (air receivers, boilers, heat exchangers, LPG vessels, safety relief valves), earth-moving machinery (excavators, loaders, backhoes, bobcats, bulldozers, dump trucks, rollers, concrete pumps), scaffolding (tube & coupler, cuplock, ringlock, mobile towers, green/red tagging) and NDT (MPI, DPI, ultrasonic thickness, visual inspection).
+- [Assessment & Training](__SITE_URL__/services/assessment-training): 60+ courses including heavy equipment and forklift operator training, rigger, signalman, banksman and flagman training, lifting supervisor and lifting engineer courses, work at height, fall protection, PASMA scaffolding and scaffolding inspector training, firefighting, fire warden and fire watcher, first aid, heat stress and HSE awareness.
+- [Instrumentation](__SITE_URL__/services/instrumentation): Inspection and verification of pressure gauges and transmitters, electrical test instruments, flow meters, temperature gauges and sensors, surveying instruments, and gas equipment (regulators, flashback arrestors, portable gas detectors).
+
+## Pages
+
+- [Home](__SITE_URL__/): Overview and FAQ
+- [About Us](__SITE_URL__/about): Company background and leadership
+- [Approvals](__SITE_URL__/approvals): Commercial license and EIAC NOC
+- [Services](__SITE_URL__/services): All three service divisions
+- [Contact Us](__SITE_URL__/contact): Phone, WhatsApp, email, location and enquiry form

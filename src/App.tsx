@@ -4,6 +4,7 @@ import { Header } from './components/layout/Header';
 import { Footer } from './components/layout/Footer';
 import { ScrollToTop } from './components/common/ScrollToTop';
 import { FloatingActions } from './components/common/FloatingActions';
+import { Seo } from './components/common/Seo';
 
 // Modular Pages
 import { Home } from './pages/Home';
@@ -19,6 +20,7 @@ export const App: React.FC = () => {
   return (
     <Router>
       <ScrollToTop />
+      <Seo />
       <div style={{ display: 'flex', flexDirection: 'column', minHeight: '100vh', position: 'relative' }}>
         <Header />
         <div style={{ flex: 1 }}>
